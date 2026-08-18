@@ -2,12 +2,12 @@
 
 
 ### Phase 0 - Problem Definition & Scoping
-- [ ] capstone-proposal.md 
-- [ ] capstone-requirements.md
+- [x] capstone-proposal.md 
+- [x] capstone-requirements.md
 
 ### Phase 1 - Architecture Design
-- [ ] capstone-architecture.md
-- [ ] capstone-technical-design.md
+- [x] capstone-architecture.md
+- [x] capstone-technical-design.md
 
 ### Phase 2 - Environment & Project Setup
 ### Phase 3 - Data & Knowledge Layer
