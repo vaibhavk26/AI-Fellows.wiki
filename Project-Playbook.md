@@ -1,6 +1,5 @@
 ## Pick One Idea, Follow The Phases
 
-
 ### Phase 0 - Problem Definition & Scoping
 - [x] capstone-proposal.md 
 - [x] capstone-requirements.md
