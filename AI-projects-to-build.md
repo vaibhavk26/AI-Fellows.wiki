@@ -1,8 +1,5 @@
 
-
-
-
-### 6 Projects by Aish Reganti
+## 6 Projects by Aish Reganti
 * YouTube: https://www.youtube.com/watch?v=jOF-AhGIP4Q
 * Resources: https://github.com/aishwaryanr/awesome-generative-ai-guide/blob/main/youtube/ai-engineer-projects.md
 
@@ -24,7 +21,9 @@ Difficulty 5 of 5. A ReAct-style agent that reasons, calls a tool, reads the res
 > Project 6: Working backwards (Optional)
 You pick 2 or 3 companies you are targeting and build something specific for them, using their public job listings and published engineering work to work out what they are likely building. It takes more effort than the other 5, and it is how you stand out among candidates who all built the same thing.
 
-### 5 Projects by Aishwarya Srinivasan
+***
+
+## 5 Projects by Aishwarya Srinivasan
 * YouTube: https://www.youtube.com/watch?v=9WIsvEswZTk
 * Resources: https://docs.google.com/document/d/1z74i4w0Nv9beVxCrxX_7syCEX6mxFRB7zfuUZ4uMZPE/edit?tab=t.0
 
